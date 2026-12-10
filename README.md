@@ -1,1 +1,1 @@
-# Software-Testing & Quality--Assurance
+# Software Testing & Quality Assurance
